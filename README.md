@@ -1,6 +1,8 @@
-# planets-engine
+# planets-engine · Universe Sandbox 风格开源行星物理引擎（TypeScript）
 
 **《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— 从 **Universe Sandbox v36.4.4** 反编译源码逐条抽出公式、重写为 **TypeScript** 的行星物理引擎，覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
+
+**搜索关键词**：Universe Sandbox、宇宙沙盘、行星模拟器、N 体引力引擎、天体物理模拟、引力模拟、太阳系模拟、TypeScript 物理引擎、开源物理引擎、单文件 JS 引擎、碰撞碎裂、潮汐锁定、大气气候、恒星演化。
 
 > 本仓库只发布**引擎本体**：单文件 JS 包、完整源码归档与引擎文档；不包含游戏主包、游戏源码、游戏截图或其他非引擎内容。
 
@@ -17,9 +19,9 @@
 
 | 文件 | 说明 | 大小 |
 |---|---|---:|
-| [planets-engine-v3.65.0-full.js](https://github.com/qingfengOfficial/planets-engine/releases/download/v3.65.0/planets-engine-v3.65.0-full.js) | 全量单文件 JS 引擎（IIFE，全局 `PlanetsEngineFull`，ES2020 压缩） | 5,988,088 B |
-| [planets-engine-v3.65.0-source.tar.gz](https://github.com/qingfengOfficial/planets-engine/releases/download/v3.65.0/planets-engine-v3.65.0-source.tar.gz) | 完整源码工程（5,163 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 15,054,650 B |
-| [SHA256SUMS.txt](https://github.com/qingfengOfficial/planets-engine/releases/download/v3.65.0/SHA256SUMS.txt) | 上述文件的 SHA-256 校验清单 | — |
+| [planets-engine-v3.65.0-full.js](https://github.com/qingfengOfficial/universe-sandbox-engine/releases/download/v3.65.0/planets-engine-v3.65.0-full.js) | 全量单文件 JS 引擎（IIFE，全局 `PlanetsEngineFull`，ES2020 压缩） | 5,988,088 B |
+| [planets-engine-v3.65.0-source.tar.gz](https://github.com/qingfengOfficial/universe-sandbox-engine/releases/download/v3.65.0/planets-engine-v3.65.0-source.tar.gz) | 完整源码工程（5,163 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 15,054,650 B |
+| [SHA256SUMS.txt](https://github.com/qingfengOfficial/universe-sandbox-engine/releases/download/v3.65.0/SHA256SUMS.txt) | 上述文件的 SHA-256 校验清单 | — |
 
 单文件 JS 包同时保存在仓库内：[`planets-engine-v3.65.0-full.js`](planets-engine-v3.65.0-full.js)。
 
