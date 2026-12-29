@@ -1,11 +1,24 @@
-# planets-engine · 开源行星物理引擎（TypeScript）
+<p align="center">
+  <img src="docs/assets/banner.png" alt="planets-engine · 开源行星物理引擎" width="100%">
+</p>
 
 <p align="center">
+  <a href="https://github.com/qingfengOfficial/planetary-physics-engine/releases/tag/v3.65.0"><img alt="Version" src="https://img.shields.io/badge/version-3.65.0-blue"></a>
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
-  <img alt="Version" src="https://img.shields.io/badge/version-3.65.0-blue">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5%2C163%20modules-3178C6">
   <img alt="Runtime dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-success">
   <img alt="Single-file JS" src="https://img.shields.io/badge/single--file%20JS-5.99%20MB-orange">
+  <img alt="Language" src="https://img.shields.io/badge/language-TypeScript%20%2F%20JavaScript-3178C6">
+</p>
+
+<p align="center">
+  <a href="#下载-release-v3650"><b>下载</b></a> ·
+  <a href="#画面与演示"><b>演示截图</b></a> ·
+  <a href="#架构"><b>架构</b></a> ·
+  <a href="#快速开始"><b>快速开始</b></a> ·
+  <a href="ENGINE.md"><b>引擎文档</b></a> ·
+  <a href="docs/SIMILAR_PROJECTS.md"><b>相似项目（中文）</b></a> ·
+  <a href="docs/SIMILAR_PROJECTS.en.md"><b>English Docs</b></a>
 </p>
 
 > **免责声明 / Disclaimer**：本项目是独立开源项目，与 Universe Sandbox 的开发商、发行商无任何关联、授权、赞助或背书关系；“Universe Sandbox” 是其权利人的商标，仅用于描述性比较。
@@ -13,15 +26,29 @@
 
 **《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— 独立实现的 **TypeScript** 行星物理引擎（系统语义与玩法风格参考同类商业行星沙盒），覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
 
-**相似项目对比 / Similar projects**：[中文版](docs/SIMILAR_PROJECTS.md) · [English](docs/SIMILAR_PROJECTS.en.md)
-
 **English overview** — planets-engine is an unofficial open source **Universe Sandbox-style** planetary physics engine written in TypeScript — an independent implementation, not affiliated with Universe Sandbox. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
 
-**搜索关键词 / Keywords**：行星物理引擎、行星模拟器 / planet simulator、太阳系模拟器 / solar system simulator、N 体引力引擎 / N-body gravity simulation、天体物理模拟 / astrophysics simulation、引力模拟 / gravity simulation、宇宙模拟 / universe simulation、TypeScript 物理引擎 / physics engine、开源物理引擎、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
+**搜索关键词 / Keywords**：行星物理引擎、planet simulator、solar system simulator、N-body gravity simulation、astrophysics simulation、universe simulation、physics engine、TypeScript、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
 
 **适用场景**：行星 / 太阳系沙盒或网页宇宙模拟器；N 体引力、碰撞、潮汐、气候等天体物理教学与科普；浏览器（WebGL / Three.js 前端）或 Node.js 的物理计算后端；行星演化、积分器与天体物理算法研究。
 
-> 本仓库只发布**引擎本体**：单文件 JS 包、完整源码归档与引擎文档；不包含游戏主包、游戏源码、游戏截图或其他非引擎内容。
+> 本仓库只发布**引擎本体**：单文件 JS 包、完整源码归档、引擎文档与引擎 demo 截图；不包含游戏主包、游戏源码、游戏本体截图或其他非引擎内容。
+
+## 画面与演示
+
+下表为源码归档内 `demo/index.html`（Three.js WebGL 前端 + planets-engine 物理内核）实机截图；**引擎本体不含渲染层**，画面由宿主前端负责。
+
+| 太阳系 | 巨撞击 · 忒伊亚 |
+|---|---|
+| ![太阳系 demo](docs/assets/demo-solar.png) | ![巨撞击 demo](docs/assets/demo-impact.png) |
+| **洛希撕裂** | **土星环 · 牧羊卫星** |
+| ![洛希撕裂 demo](docs/assets/demo-roche.png) | ![土星环 demo](docs/assets/demo-ring.png) |
+
+## 架构
+
+![planets-engine 架构图](docs/assets/architecture.png)
+
+**引擎与渲染解耦，只负责“算”**：`planets-engine` 输出数值状态、事件、快照与 MCP Tool API；WebGL / Three.js 渲染、UI、存档与时间控制由调用方实现。完整说明见 [引擎定位](#引擎定位) 与 [ENGINE.md](ENGINE.md)。
 
 ## 引擎定位
 
@@ -45,7 +72,7 @@
 **SHA-256**
 
 - `planets-engine-v3.65.0-full.js`：`bc6397069faab10de7e32fe23a45380133d7ae25d270d617f18fd5a64066a37b`
-- `planets-engine-v3.65.0-source.tar.gz`：`a1b41734191304c5d7080ed9c3c01ae7b1037796d240fda2854d341e461734fc`
+- `planets-engine-v3.65.0-source.tar.gz`：`5f8963cd1b54ed24c43841d8f7c24928fa27890f80694c61921986462f563797`
 
 ## 能力总览
 
