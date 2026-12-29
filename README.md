@@ -21,12 +21,12 @@
   <a href="docs/SIMILAR_PROJECTS.en.md"><b>English Docs</b></a>
 </p>
 
-> **免责声明 / Disclaimer**：本项目是独立开源项目，与 Universe Sandbox 的开发商、发行商无任何关联、授权、赞助或背书关系；“Universe Sandbox” 是其权利人的商标，仅用于描述性比较。
-> This is an unofficial, independent open-source project. Not affiliated with, endorsed by, or sponsored by Giant Army or Universe Sandbox. "Universe Sandbox" is a trademark of its respective owner, mentioned only for descriptive comparison.
+> **设计参考 / Design reference**：宇宙沙盘（Universe Sandbox）游戏引擎。
+> Design reference: the Universe Sandbox game engine.
 
-**《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— 独立实现的 **TypeScript** 行星物理引擎（系统语义与玩法风格参考同类商业行星沙盒），覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
+**《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— **TypeScript** 行星物理引擎（设计参考宇宙沙盘游戏引擎），覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
 
-**English overview** — planets-engine is an unofficial open source **Universe Sandbox-style** planetary physics engine written in TypeScript — an independent implementation, not affiliated with Universe Sandbox. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
+**English overview** — planets-engine is an open source planetary physics engine written in TypeScript, designed with reference to the **Universe Sandbox** game engine. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
 
 **搜索关键词 / Keywords**：行星物理引擎、planet simulator、solar system simulator、N-body gravity simulation、astrophysics simulation、universe simulation、physics engine、TypeScript、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
 
@@ -64,7 +64,7 @@
 | 文件 | 说明 | 大小 |
 |---|---|---:|
 | [planets-engine-v3.65.0-full.js](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.65.0/planets-engine-v3.65.0-full.js) | 全量单文件 JS 引擎（IIFE，全局 `PlanetsEngineFull`，ES2020 压缩） | 5,988,088 B |
-| [planets-engine-v3.65.0-source.tar.gz](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.65.0/planets-engine-v3.65.0-source.tar.gz) | 完整源码工程（5,163 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 12,840,448 B |
+| [planets-engine-v3.65.0-source.tar.gz](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.65.0/planets-engine-v3.65.0-source.tar.gz) | 完整源码工程（5,163 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 12,839,980 B |
 | [SHA256SUMS.txt](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.65.0/SHA256SUMS.txt) | 上述文件的 SHA-256 校验清单 | — |
 
 单文件 JS 包同时保存在仓库内：[`planets-engine-v3.65.0-full.js`](planets-engine-v3.65.0-full.js)。
@@ -72,7 +72,7 @@
 **SHA-256**
 
 - `planets-engine-v3.65.0-full.js`：`bc6397069faab10de7e32fe23a45380133d7ae25d270d617f18fd5a64066a37b`
-- `planets-engine-v3.65.0-source.tar.gz`：`5f8963cd1b54ed24c43841d8f7c24928fa27890f80694c61921986462f563797`
+- `planets-engine-v3.65.0-source.tar.gz`：`ca58251b3ffb1deb9457b4b11e8ed8feed3b9a1841a20f3823464d318d05407a`
 
 ## 能力总览
 

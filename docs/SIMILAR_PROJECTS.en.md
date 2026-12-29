@@ -1,6 +1,6 @@
 # Similar Projects Survey & Positioning Comparison (English)
 
-> **Disclaimer**: This independent survey is not affiliated with, endorsed by, or sponsored by Giant Army or Universe Sandbox. Names are used for descriptive comparison only; trademarks belong to their respective owners.
+> **Design reference**: the Universe Sandbox game engine.
 
 > Subject: [qingfengOfficial/planetary-physics-engine](https://github.com/qingfengOfficial/planetary-physics-engine) (planets-engine v3.65.0)
 > Survey date: 2026-12-29

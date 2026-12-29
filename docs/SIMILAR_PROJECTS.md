@@ -1,6 +1,6 @@
 # 相似项目调研与定位对比（中文版）
 
-> **免责声明**：本调研为独立文档，与 Universe Sandbox 的开发商、发行商无任何关联、授权或背书关系；相关名称仅用于描述性比较，商标归其权利人所有。
+> **设计参考**：宇宙沙盘（Universe Sandbox）游戏引擎。
 
 > 调研对象：[qingfengOfficial/planetary-physics-engine](https://github.com/qingfengOfficial/planetary-physics-engine)（planets-engine v3.65.0）
 > 调研日期：2026-12-29

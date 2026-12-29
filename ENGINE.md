@@ -2,16 +2,16 @@
 
 本仓库的 [`planets-engine-v3.65.0-full.js`](planets-engine-v3.65.0-full.js) 由 **planets-engine v3.65.0** 完整源码工程编译并合并为**一个 JS 文件**，可以直接用 `<script>` 引入，或在任意 JS 运行环境中加载。
 
-> **免责声明 / Disclaimer**：本项目是独立开源项目，与 Universe Sandbox 的开发商、发行商无任何关联、授权、赞助或背书关系；“Universe Sandbox” 是其权利人的商标，仅用于描述性比较。
-> This is an unofficial, independent open-source project. Not affiliated with, endorsed by, or sponsored by Giant Army or Universe Sandbox. "Universe Sandbox" is a trademark of its respective owner, mentioned only for descriptive comparison.
+> **设计参考 / Design reference**：宇宙沙盘（Universe Sandbox）游戏引擎。
+> Design reference: the Universe Sandbox game engine.
 
 | 项目 | 值 |
 |---|---|
 | 引擎版本 | `3.65.0`（`package.json` version / 源码 README 标题均为 v3.65） |
 | 单文件包 | `planets-engine-v3.65.0-full.js` · **5,988,088 字节** |
 | SHA-256 | `bc6397069faab10de7e32fe23a45380133d7ae25d270d617f18fd5a64066a37b` |
-| 源码工程包 | `planets-engine-v3.65.0-source.tar.gz` · **12,840,448 字节** |
-| 源码包 SHA-256 | `5f8963cd1b54ed24c43841d8f7c24928fa27890f80694c61921986462f563797` |
+| 源码工程包 | `planets-engine-v3.65.0-source.tar.gz` · **12,839,980 字节** |
+| 源码包 SHA-256 | `ca58251b3ffb1deb9457b4b11e8ed8feed3b9a1841a20f3823464d318d05407a` |
 | 打包格式 | IIFE，全局变量 `PlanetsEngineFull`，ES2020，压缩，`legal-comments=none` |
 | 模块 | `dist/src` 下 **5,163** 个 JS 模块全部打入（缺失 0） |
 | 导出 | **6,936** 个导出；与原生 ESM 入口 `dist/src/index.js` 的导出名逐项一致（缺失 0） |
