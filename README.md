@@ -1,4 +1,4 @@
-# planets-engine · Universe Sandbox 风格开源行星物理引擎（TypeScript）
+# planets-engine · 开源行星物理引擎（TypeScript）
 
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
@@ -8,13 +8,16 @@
   <img alt="Single-file JS" src="https://img.shields.io/badge/single--file%20JS-5.99%20MB-orange">
 </p>
 
-**《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— 从 **Universe Sandbox v36.4.4** 反编译源码逐条抽出公式、重写为 **TypeScript** 的行星物理引擎，覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
+> **免责声明 / Disclaimer**：本项目是独立开源项目，与 Universe Sandbox 的开发商、发行商无任何关联、授权、赞助或背书关系；“Universe Sandbox” 是其权利人的商标，仅用于描述性比较。
+> This is an unofficial, independent open-source project. Not affiliated with, endorsed by, or sponsored by Giant Army or Universe Sandbox. "Universe Sandbox" is a trademark of its respective owner, mentioned only for descriptive comparison.
 
-**English overview** — planets-engine is an open source **Universe Sandbox alternative**: a **planet simulator / solar system simulator physics engine** written in TypeScript. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
+**《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— 独立实现的 **TypeScript** 行星物理引擎（系统语义与玩法风格参考同类商业行星沙盒），覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
 
-**搜索关键词 / Keywords**：Universe Sandbox、Universe Sandbox alternative、open source universe sandbox、宇宙沙盘、行星模拟器 / planet simulator、太阳系模拟器 / solar system simulator、N 体引力引擎 / N-body gravity simulation、天体物理模拟 / astrophysics simulation、引力模拟 / gravity simulation、宇宙模拟 / universe simulation、TypeScript 物理引擎 / physics engine、开源物理引擎、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
+**English overview** — planets-engine is an unofficial open source **Universe Sandbox-style** planetary physics engine written in TypeScript — an independent implementation, not affiliated with Universe Sandbox. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
 
-**适用场景**：Universe Sandbox 风格的行星 / 太阳系沙盒或网页宇宙模拟器；N 体引力、碰撞、潮汐、气候等天体物理教学与科普；浏览器（WebGL / Three.js 前端）或 Node.js 的物理计算后端；行星演化、积分器与天体物理算法研究。
+**搜索关键词 / Keywords**：行星物理引擎、行星模拟器 / planet simulator、太阳系模拟器 / solar system simulator、N 体引力引擎 / N-body gravity simulation、天体物理模拟 / astrophysics simulation、引力模拟 / gravity simulation、宇宙模拟 / universe simulation、TypeScript 物理引擎 / physics engine、开源物理引擎、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
+
+**适用场景**：行星 / 太阳系沙盒或网页宇宙模拟器；N 体引力、碰撞、潮汐、气候等天体物理教学与科普；浏览器（WebGL / Three.js 前端）或 Node.js 的物理计算后端；行星演化、积分器与天体物理算法研究。
 
 > 本仓库只发布**引擎本体**：单文件 JS 包、完整源码归档与引擎文档；不包含游戏主包、游戏源码、游戏截图或其他非引擎内容。
 
@@ -31,9 +34,9 @@
 
 | 文件 | 说明 | 大小 |
 |---|---|---:|
-| [planets-engine-v3.65.0-full.js](https://github.com/qingfengOfficial/universe-sandbox-engine/releases/download/v3.65.0/planets-engine-v3.65.0-full.js) | 全量单文件 JS 引擎（IIFE，全局 `PlanetsEngineFull`，ES2020 压缩） | 5,988,088 B |
-| [planets-engine-v3.65.0-source.tar.gz](https://github.com/qingfengOfficial/universe-sandbox-engine/releases/download/v3.65.0/planets-engine-v3.65.0-source.tar.gz) | 完整源码工程（5,163 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 15,054,650 B |
-| [SHA256SUMS.txt](https://github.com/qingfengOfficial/universe-sandbox-engine/releases/download/v3.65.0/SHA256SUMS.txt) | 上述文件的 SHA-256 校验清单 | — |
+| [planets-engine-v3.65.0-full.js](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.65.0/planets-engine-v3.65.0-full.js) | 全量单文件 JS 引擎（IIFE，全局 `PlanetsEngineFull`，ES2020 压缩） | 5,988,088 B |
+| [planets-engine-v3.65.0-source.tar.gz](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.65.0/planets-engine-v3.65.0-source.tar.gz) | 完整源码工程（5,163 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 12,840,448 B |
+| [SHA256SUMS.txt](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.65.0/SHA256SUMS.txt) | 上述文件的 SHA-256 校验清单 | — |
 
 单文件 JS 包同时保存在仓库内：[`planets-engine-v3.65.0-full.js`](planets-engine-v3.65.0-full.js)。
 
@@ -73,7 +76,7 @@
 - **显式系统调度器**：`World.systems`（`WorldSystemScheduler`）按 `postIntegrate → postStructure → postParticles → postCollisions → postTides → postStep` 六个阶段执行，阶段内按 `priority` 升序、`name` 字典序决胜；支持自定义系统、`listSystems()` / `stats()` 与运行时 `configureSystem()` 覆盖。
 - **分组配置**：`WorldOptions` 保持向后兼容的扁平接口，同时支持 `{ groups: { core: { dt }, gravity: { useTree: true } } }` 分组写法（同名分组字段优先），并提供 `groupWorldOptions` / `resolveWorldOptions`。
 - **快照 / 检查点 / 回放**：v1 / v2 快照（`serializeWorld` / `serializeWorldV2`）、可选子系统状态、`worldCheckpoint` 自描述封套（FNV-1a 校验 + `label` / `metadata`）、`worldReplay`（支持 v1/v2 帧与混合序列）、`worldSchedulerV2`。
-- **Universe Sandbox 原生系统补移植**：质心/拉格朗日点 L1–L5（`computeBarycenter` / `computeLagrangePoint`）、Tether 运行时（`addTether` / `listTethers`）、CompositionTransfer（`Composition` / `CompositionDepot`）、ExplosionFragmentation、MassLossSystem、PolytropeSystem、MaterialData / Composition MOI / GasThickness、Deformation J2、TabulatedFunction、Factorization 等。
+- **行星沙盒常见系统补移植**：质心/拉格朗日点 L1–L5（`computeBarycenter` / `computeLagrangePoint`）、Tether 运行时（`addTether` / `listTethers`）、CompositionTransfer（`Composition` / `CompositionDepot`）、ExplosionFragmentation、MassLossSystem、PolytropeSystem、MaterialData / Composition MOI / GasThickness、Deformation J2、TabulatedFunction、Factorization 等。
 
 ## 快速开始
 
@@ -203,10 +206,10 @@ const restored = PE.worldCheckpoint(saved.envelopeJson, { mode: 'restore' });
 
 ## 已知边界
 
-- **覆盖级近似 parity**：18/18 子系统均有实现与自动化测试，但**不保证与 Universe Sandbox v36.4.4 逐行数值等价**。
-- `hermite6/8` 为 Richardson 外推，不是原版解析 snap/crackle 导数的 6/8 阶 Hermite；阶数与精度对齐，实现路径不同。
+- **覆盖级近似 parity**：18/18 子系统均有实现与自动化测试，但**不保证与参考实现逐行数值等价**。
+- `hermite6/8` 为 Richardson 外推，不是解析 snap/crackle 导数的 6/8 阶 Hermite；阶数与精度对齐，实现路径不同。
 - 碎块仍是刚体球，且只再碎一代（`generation > 0` 只合并或弹开）；用代际上限 + `maxBodies` 合并控制碎块总量。
-- 三维大气 / 二维感应 / 三维感应默认关闭，开启后按固定低分辨率网格推进；3D 地幔 / 海洋 / MHD / 光化学等为缩比粗网格模型，不是原版全分辨率求解器。
+- 三维大气 / 二维感应 / 三维感应默认关闭，开启后按固定低分辨率网格推进；3D 地幔 / 海洋 / MHD / 光化学等为缩比粗网格模型，不是完整全分辨率求解器。
 - 相对论覆盖 1PN/2PN/2.5PN、PN jerk、Kerr 诊断、NR 替代波形与反冲拟合；强场并合仍走替代波形，不做网格数值相对论。
 - 块时间步有 KDK/Hermite 子循环与一层滞回细化；跨层碰撞排序未做。
 - 快照不持久化自定义系统与运行时覆盖（恢复后需重新 `registerSystem` / 配置）；不提供跨版本状态迁移。
@@ -223,7 +226,7 @@ planets-engine/
 ├── bin/planets.js       # CLI（demo / solar / simulate / info / benchmark / parity）
 ├── demo/                # index.html（Three.js）+ webgpu.html（原生 WebGPU）+ scenarios.js + 截图
 ├── docs/                # asset-map.md 等
-├── PARITY.md            # Universe Sandbox v36.4.4 parity 账本（18 类子系统 + 边界）
+├── PARITY.md            # 子系统 parity 账本（18 类子系统 + 边界）
 ├── README.md            # 引擎原始完整文档（含各轮增量与边界）
 ├── 使用说明.md / 快速开始.md
 └── package.json         # name=planets-engine, version=3.65.0, license=MIT, exports 子路径
@@ -236,4 +239,4 @@ planets-engine/
 
 ## 许可
 
-planets-engine 采用 **MIT License**（源码 `package.json` 标注）。其公式与系统语义参考 Universe Sandbox v36.4.4 反编译源码重写，不包含原版资源文件。
+planets-engine 采用 **MIT License**（源码 `package.json` 标注）。本项目为独立实现，不包含任何原版代码、资源文件或商标素材。

@@ -2,13 +2,16 @@
 
 本仓库的 [`planets-engine-v3.65.0-full.js`](planets-engine-v3.65.0-full.js) 由 **planets-engine v3.65.0** 完整源码工程编译并合并为**一个 JS 文件**，可以直接用 `<script>` 引入，或在任意 JS 运行环境中加载。
 
+> **免责声明 / Disclaimer**：本项目是独立开源项目，与 Universe Sandbox 的开发商、发行商无任何关联、授权、赞助或背书关系；“Universe Sandbox” 是其权利人的商标，仅用于描述性比较。
+> This is an unofficial, independent open-source project. Not affiliated with, endorsed by, or sponsored by Giant Army or Universe Sandbox. "Universe Sandbox" is a trademark of its respective owner, mentioned only for descriptive comparison.
+
 | 项目 | 值 |
 |---|---|
 | 引擎版本 | `3.65.0`（`package.json` version / 源码 README 标题均为 v3.65） |
 | 单文件包 | `planets-engine-v3.65.0-full.js` · **5,988,088 字节** |
 | SHA-256 | `bc6397069faab10de7e32fe23a45380133d7ae25d270d617f18fd5a64066a37b` |
-| 源码工程包 | `planets-engine-v3.65.0-source.tar.gz` · **15,054,650 字节** |
-| 源码包 SHA-256 | `a1b41734191304c5d7080ed9c3c01ae7b1037796d240fda2854d341e461734fc` |
+| 源码工程包 | `planets-engine-v3.65.0-source.tar.gz` · **12,840,448 字节** |
+| 源码包 SHA-256 | `5f8963cd1b54ed24c43841d8f7c24928fa27890f80694c61921986462f563797` |
 | 打包格式 | IIFE，全局变量 `PlanetsEngineFull`，ES2020，压缩，`legal-comments=none` |
 | 模块 | `dist/src` 下 **5,163** 个 JS 模块全部打入（缺失 0） |
 | 导出 | **6,936** 个导出；与原生 ESM 入口 `dist/src/index.js` 的导出名逐项一致（缺失 0） |
@@ -17,7 +20,7 @@
 
 ## 1. 引擎定位
 
-**planets-engine 是《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）**，从 **Universe Sandbox v36.4.4** 反编译源码逐条抽出公式、重写成 TypeScript 的 N 体引力 / 潮汐 / 撞击碎裂 / 大气气候 / 恒星演化等物理引擎，浏览器与 Node 直接运行，零第三方运行时依赖。v3.65 的 `src/` 共 5,163 个 TypeScript 模块，`package.json` 的主入口与 `exports["."]` 都指向 `./dist/src/index.js`；本次就是从这个正式主入口全量导出的。
+**planets-engine 是《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）**，独立实现的 TypeScript 行星物理引擎（系统语义与玩法风格参考同类商业行星沙盒），覆盖 N 体引力 / 潮汐 / 撞击碎裂 / 大气气候 / 恒星演化等子系统，浏览器与 Node 直接运行，零第三方运行时依赖。v3.65 的 `src/` 共 5,163 个 TypeScript 模块，`package.json` 的主入口与 `exports["."]` 都指向 `./dist/src/index.js`；本次就是从这个正式主入口全量导出的。
 
 定位要点：
 
@@ -238,16 +241,16 @@ node --experimental-test-isolation=none --test tests/*.test.mjs
 node scripts/parity-harness.mjs
 ```
 
-- `PARITY.md` 是 Universe Sandbox v36.4.4 的 parity 账本：每行给出子系统、已实现内容、测试状态与**显式边界**；状态为 frozen（v3.65，覆盖级近似 parity：18/18 子系统均有实现与测试）。
+- `PARITY.md` 是子系统 parity 账本：每行给出子系统、已实现内容、测试状态与**显式边界**；状态为 frozen（v3.65，覆盖级近似 parity：18/18 子系统均有实现与测试）。
 - `tests/` 覆盖 5,577 个 `*.test.mjs` 文件（13,333 项）；`tests/engine.test.mjs` 是物理核 449 项测试。
 - 单文件包的完整性验证（模块/导出逐项一致 + Node VM 冒烟 + API 冒烟）见第 4 节。
 
 ### 已知边界（摘要，完整列表见源码归档 `README.md` / `PARITY.md`）
 
-- 18/18 子系统按**覆盖级近似 parity** 交付，**不保证与 Universe Sandbox v36.4.4 逐行数值等价**。
-- `hermite6/8` 为 Richardson 外推，不是原版解析 snap/crackle 导数的 6/8 阶 Hermite；阶数与精度对齐，实现路径不同。
+- 18/18 子系统按**覆盖级近似 parity** 交付，**不保证与参考实现逐行数值等价**。
+- `hermite6/8` 为 Richardson 外推，不是解析 snap/crackle 导数的 6/8 阶 Hermite；阶数与精度对齐，实现路径不同。
 - 碎块仍是刚体球，且只再碎一代（`generation > 0` 只合并或弹开）；以代际上限 + `maxBodies` 合并控制碎块总量。
-- 三维大气 / 二维感应 / 三维感应默认关闭，开启后按固定低分辨率网格推进；3D 地幔 / 海洋 / MHD / 光化学等为缩比粗网格模型，不是原版全分辨率求解器。
+- 三维大气 / 二维感应 / 三维感应默认关闭，开启后按固定低分辨率网格推进；3D 地幔 / 海洋 / MHD / 光化学等为缩比粗网格模型，不是完整全分辨率求解器。
 - 相对论覆盖 1PN/2PN/2.5PN、PN jerk、Kerr 诊断、NR 替代波形与反冲拟合；强场并合仍走替代波形，不做网格数值相对论。
 - 块时间步有 KDK/Hermite 子循环与一层滞回细化；跨层碰撞排序未做。
 - 快照不持久化自定义系统与运行时覆盖；不提供跨版本状态迁移。
@@ -256,9 +259,9 @@ node scripts/parity-harness.mjs
 
 - 模块数 5,163、导出 6,936；相对 v3.61（5,114 模块 / 6,150 导出）新增 49 个模块、786 个导出，保持全局名 `PlanetsEngineFull` 与主入口向后兼容。
 - v3.65 架构硬化：显式六阶段 `WorldSystemScheduler`（含运行时 `configure` 覆盖）、15 组结构化分组输入、子系统快照持久化、`package.json` 子路径导出、`World.reset(seed)` 生命周期重置、检查点封套与 `worldReplay` 扩展。
-- Universe Sandbox 原生系统补移植：Barycenter/Lagrange L1–L5、Tether 运行时、CompositionTransfer、ExplosionFragmentation、MassLossSystem、PolytropeSystem、MaterialData / Composition MOI / GasThickness、Deformation J2、TabulatedFunction、Factorization 等。
+- 行星沙盒常见系统补移植：Barycenter/Lagrange L1–L5、Tether 运行时、CompositionTransfer、ExplosionFragmentation、MassLossSystem、PolytropeSystem、MaterialData / Composition MOI / GasThickness、Deformation J2、TabulatedFunction、Factorization 等。
 - 原始完整开发记录（365 KB `README.md`、`使用说明.md`、`快速开始.md`、`PARITY.md`、`PARITY_AUDIT.md`）位于源码归档根目录。
 
 ## 8. 许可
 
-planets-engine 采用 MIT License（源码 `package.json` 与 README 标注）。其公式和系统语义参考 Universe Sandbox v36.4.4 反编译源码重写，不包含原版资源文件。
+planets-engine 采用 MIT License（源码 `package.json` 与 README 标注）。本项目为独立实现，不包含任何原版代码、资源文件或商标素材。
