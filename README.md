@@ -13,6 +13,8 @@
 
 **《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— 独立实现的 **TypeScript** 行星物理引擎（系统语义与玩法风格参考同类商业行星沙盒），覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
 
+**相似项目对比 / Similar projects**：[中文版](docs/SIMILAR_PROJECTS.md) · [English](docs/SIMILAR_PROJECTS.en.md)
+
 **English overview** — planets-engine is an unofficial open source **Universe Sandbox-style** planetary physics engine written in TypeScript — an independent implementation, not affiliated with Universe Sandbox. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
 
 **搜索关键词 / Keywords**：行星物理引擎、行星模拟器 / planet simulator、太阳系模拟器 / solar system simulator、N 体引力引擎 / N-body gravity simulation、天体物理模拟 / astrophysics simulation、引力模拟 / gravity simulation、宇宙模拟 / universe simulation、TypeScript 物理引擎 / physics engine、开源物理引擎、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
@@ -236,6 +238,7 @@ planets-engine/
 
 - [ENGINE.md](ENGINE.md)：引擎定位、包结构与子路径导出、编译合并方法、完整性验证、浏览器 / Node 用法、测试与边界说明。
 - 源码归档内的原始文档（365 KB `README.md`、`使用说明.md`、`快速开始.md`、`PARITY.md`、`PARITY_AUDIT.md`）保留完整开发记录与逐项边界。
+- 相似项目调研与定位对比：[中文版](docs/SIMILAR_PROJECTS.md) · [English](docs/SIMILAR_PROJECTS.en.md)（同文档亦包含在源码归档 `docs/` 中）。
 
 ## 许可
 
