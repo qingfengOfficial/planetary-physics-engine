@@ -32,17 +32,17 @@
 
 **适用场景**：行星 / 太阳系沙盒或网页宇宙模拟器；N 体引力、碰撞、潮汐、气候等天体物理教学与科普；浏览器（WebGL / Three.js 前端）或 Node.js 的物理计算后端；行星演化、积分器与天体物理算法研究。
 
-> 本仓库只发布**引擎本体**：单文件 JS 包、完整源码归档、引擎文档与引擎 demo 截图；不包含游戏主包、游戏源码、游戏本体截图或其他非引擎内容。
+> 本仓库只发布**引擎本体**：单文件 JS 包、完整源码归档、引擎文档与演示截图（取自基于本引擎的《引力纪元》实机画面）；不包含游戏主包、游戏源码或其他非引擎内容。
 
 ## 画面与演示
 
-下表为源码归档内 `demo/index.html`（Three.js WebGL 前端 + planets-engine 物理内核）实机截图；**引擎本体不含渲染层**，画面由宿主前端负责。
+下表为基于本引擎的《引力纪元》实机截图（v124–v132 桌面 1440×900，Three.js WebGL 前端 + planets-engine 物理内核）；**引擎本体不含渲染层**，画面与界面由宿主前端负责。
 
-| 太阳系 | 巨撞击 · 忒伊亚 |
+| 太阳系 · 地球 | 木星近景 · 气候能量账本 |
 |---|---|
-| ![太阳系 demo](docs/assets/demo-solar.png) | ![巨撞击 demo](docs/assets/demo-impact.png) |
-| **洛希撕裂** | **土星环 · 牧羊卫星** |
-| ![洛希撕裂 demo](docs/assets/demo-roche.png) | ![土星环 demo](docs/assets/demo-ring.png) |
+| ![太阳系 · 地球](docs/assets/game-solar.png) | ![木星近景 · 气候能量账本](docs/assets/game-jupiter.png) |
+| **行星工坊 · 地球** | **并合演化 · 恒星** |
+| ![行星工坊](docs/assets/game-forge.png) | ![并合演化 · 恒星](docs/assets/game-evolve.png) |
 
 ## 架构
 
