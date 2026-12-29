@@ -1,8 +1,20 @@
 # planets-engine · Universe Sandbox 风格开源行星物理引擎（TypeScript）
 
+<p align="center">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
+  <img alt="Version" src="https://img.shields.io/badge/version-3.65.0-blue">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5%2C163%20modules-3178C6">
+  <img alt="Runtime dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-success">
+  <img alt="Single-file JS" src="https://img.shields.io/badge/single--file%20JS-5.99%20MB-orange">
+</p>
+
 **《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— 从 **Universe Sandbox v36.4.4** 反编译源码逐条抽出公式、重写为 **TypeScript** 的行星物理引擎，覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
 
-**搜索关键词**：Universe Sandbox、宇宙沙盘、行星模拟器、N 体引力引擎、天体物理模拟、引力模拟、太阳系模拟、TypeScript 物理引擎、开源物理引擎、单文件 JS 引擎、碰撞碎裂、潮汐锁定、大气气候、恒星演化。
+**English overview** — planets-engine is an open source **Universe Sandbox alternative**: a **planet simulator / solar system simulator physics engine** written in TypeScript. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
+
+**搜索关键词 / Keywords**：Universe Sandbox、Universe Sandbox alternative、open source universe sandbox、宇宙沙盘、行星模拟器 / planet simulator、太阳系模拟器 / solar system simulator、N 体引力引擎 / N-body gravity simulation、天体物理模拟 / astrophysics simulation、引力模拟 / gravity simulation、宇宙模拟 / universe simulation、TypeScript 物理引擎 / physics engine、开源物理引擎、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
+
+**适用场景**：Universe Sandbox 风格的行星 / 太阳系沙盒或网页宇宙模拟器；N 体引力、碰撞、潮汐、气候等天体物理教学与科普；浏览器（WebGL / Three.js 前端）或 Node.js 的物理计算后端；行星演化、积分器与天体物理算法研究。
 
 > 本仓库只发布**引擎本体**：单文件 JS 包、完整源码归档与引擎文档；不包含游戏主包、游戏源码、游戏截图或其他非引擎内容。
 
