@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 文档 / Documentation
+    url: https://github.com/qingfengOfficial/planetary-physics-engine#readme
+    about: 使用说明、API 速览与下载入口
+  - name: 引擎文档 / ENGINE.md
+    url: https://github.com/qingfengOfficial/planetary-physics-engine/blob/main/ENGINE.md
+    about: 单文件包结构、版本与完整性信息
+  - name: 讨论区 / Discussions
+    url: https://github.com/qingfengOfficial/planetary-physics-engine/discussions
+    about: 提问、想法与使用展示

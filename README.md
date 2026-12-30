@@ -9,12 +9,15 @@
   <img alt="Runtime dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-success">
   <img alt="Single-file JS" src="https://img.shields.io/badge/single--file%20JS-5.99%20MB-orange">
   <img alt="Language" src="https://img.shields.io/badge/language-TypeScript%20%2F%20JavaScript-3178C6">
+  <img alt="GitHub stars" src="https://img.shields.io/github/stars/qingfengOfficial/planetary-physics-engine?logo=github">
+  <img alt="GitHub forks" src="https://img.shields.io/github/forks/qingfengOfficial/planetary-physics-engine?logo=github">
 </p>
 
 <p align="center">
   <a href="#下载-release-v3650"><b>下载</b></a> ·
   <a href="#画面与演示"><b>演示截图</b></a> ·
   <a href="#架构"><b>架构</b></a> ·
+  <a href="#为什么选择本引擎"><b>为什么选择</b></a> ·
   <a href="#快速开始"><b>快速开始</b></a> ·
   <a href="ENGINE.md"><b>引擎文档</b></a> ·
   <a href="docs/SIMILAR_PROJECTS.md"><b>相似项目（中文）</b></a> ·
@@ -49,6 +52,14 @@
 ![planets-engine 架构图](docs/assets/architecture.png)
 
 **引擎与渲染解耦，只负责“算”**：`planets-engine` 输出数值状态、事件、快照与 MCP Tool API；WebGL / Three.js 渲染、UI、存档与时间控制由调用方实现。完整说明见 [引擎定位](#引擎定位) 与 [ENGINE.md](ENGINE.md)。
+
+## 为什么选择本引擎
+
+- **单文件零依赖**：5.99 MB 单 JS 包（IIFE，全局 `PlanetsEngineFull`），浏览器 `<script>` 与 Node 直接运行，无需 WASM、后端或第三方运行时依赖。
+- **计算覆盖广**：N 体引力（Hermite 4/6/8、Barnes-Hut 八叉树）、碰撞碎裂、潮汐锁定、洛希撕裂、大气气候、磁场、行星环、恒星演化等 18 类子系统的数值计算。
+- **引擎与渲染解耦**：只输出数值状态、事件、快照与 MCP Tool API，可接 Three.js / WebGL 或任意前端、Node 后端。
+- **可核验**：完整 TypeScript 源码归档、13,333 项自测、5,555 项 parity harness，以及明确的已知边界说明。
+- **与同类项目差异**：现有高星项目多为太阳系/天文可视化或通用 N 体库；本引擎定位为可嵌入的行星物理/演化计算内核。详细对比见 [相似项目（中文）](docs/SIMILAR_PROJECTS.md) / [English](docs/SIMILAR_PROJECTS.en.md)。
 
 ## 引擎定位
 
@@ -270,3 +281,5 @@ planets-engine/
 ## 许可
 
 planets-engine 采用 **MIT License**（源码 `package.json` 标注）。本项目为独立实现，不包含任何原版代码、资源文件或商标素材。
+
+如果这个项目对你有帮助，欢迎 **Star / Fork**，或分享给需要行星物理仿真的朋友。

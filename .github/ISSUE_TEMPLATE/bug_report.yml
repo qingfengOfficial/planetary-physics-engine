@@ -1,0 +1,57 @@
+name: Bug report / 问题反馈
+description: Report a reproducible bug in planets-engine / 反馈引擎的可复现问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填写可复现信息；涉及视觉/界面问题请附截图或录屏。
+        Thanks for reporting! Please include reproduction details and screenshots if applicable.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 现象 / What happened
+      description: 实际发生了什么？期望结果是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1. 加载场景 / 调用 API ...
+        2. 设置参数 ...
+        3. 观察到 ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 引擎版本 / Version
+      placeholder: "v3.65.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: 运行环境 / Runtime
+      options:
+        - Browser (single-file JS)
+        - Node.js
+        - TypeScript source / build
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 浏览器/系统/场景或输入 / Environment & input
+      description: 浏览器版本、操作系统、场景名或最小复现输入；可附控制台报错。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认 / Checklist
+      options:
+        - label: 我已搜索现有 issues，没有找到相同问题
+          required: true
