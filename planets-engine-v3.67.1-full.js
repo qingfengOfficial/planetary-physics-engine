@@ -1,5 +1,5 @@
-/* ===== planets-engine v3.67.0 全量单文件包（MIT License）=====
-   来源：planets-engine-v3.67.0-source.tar.gz（package.json 3.67.0）
+/* ===== planets-engine v3.67.1 全量单文件包（MIT License）=====
+   来源：planets-engine-v3.67.1-source.tar.gz（package.json 3.67.1）
    构建：tsc 6.0.3 编译 src/ → dist/src/index.js（5,165 个模块 / 6,959 个导出）
         esbuild 0.28.2 --bundle --format=iife --global-name=PlanetsEngineFull --minify --target=es2020 --legal-comments=none
    用法：浏览器中作为普通脚本加载后使用 window.PlanetsEngineFull

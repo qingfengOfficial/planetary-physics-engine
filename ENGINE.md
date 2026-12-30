@@ -1,17 +1,17 @@
-# planets-engine v3.67.0 单文件引擎包
+# planets-engine v3.67.1 单文件引擎包
 
-本仓库的 [`planets-engine-v3.67.0-full.js`](planets-engine-v3.67.0-full.js) 由 **planets-engine v3.67.0** 完整源码工程编译并合并为**一个 JS 文件**，可以直接用 `<script>` 引入，或在任意 JS 运行环境中加载。
+本仓库的 [`planets-engine-v3.67.1-full.js`](planets-engine-v3.67.1-full.js) 由 **planets-engine v3.67.1** 完整源码工程编译并合并为**一个 JS 文件**，可以直接用 `<script>` 引入，或在任意 JS 运行环境中加载。
 
 > **设计参考 / Design reference**：宇宙沙盘（Universe Sandbox）游戏引擎。
 > Design reference: the Universe Sandbox game engine.
 
 | 项目 | 值 |
 |---|---|
-| 引擎版本 | `3.67.0`（`package.json` version / 源码 README 标题均为 v3.67） |
-| 单文件包 | `planets-engine-v3.67.0-full.js` · **6,014,721 字节** |
-| SHA-256 | `06bfe077f6a8ff5f58101e02cb2944e3a2e28f26fa10a042e1f0480811ed476c` |
-| 源码工程包 | `planets-engine-v3.67.0-source.tar.gz` · **12,904,973 字节** |
-| 源码包 SHA-256 | `22280b8695fd196b4509151fb67fbd85cde238c2b745fdf017019556c0ca8b0c` |
+| 引擎版本 | `3.67.1`（`package.json` version / 源码 README 标题为 v3.67.1） |
+| 单文件包 | `planets-engine-v3.67.1-full.js` · **6,014,721 字节** |
+| SHA-256 | `faa9f405e7c7966993864cc207a97ef1612e59155478116df6946e2976e21ce3` |
+| 源码工程包 | `planets-engine-v3.67.1-source.tar.gz` · **12,905,059 字节** |
+| 源码包 SHA-256 | `ec260ae8d713907bf08e7b76ec35c200c2bd334548d9c5e06003cc587cfbed94` |
 | 打包格式 | IIFE，全局变量 `PlanetsEngineFull`，ES2020，压缩，`legal-comments=none` |
 | 模块 | `dist/src` 下 **5,165** 个 JS 模块全部打入（缺失 0） |
 | 导出 | **6,959** 个导出；与原生 ESM 入口 `dist/src/index.js` 的导出名逐项一致（缺失 0） |
@@ -33,14 +33,14 @@
 
 ## 2. 包结构与导出
 
-### 单文件包（`planets-engine-v3.67.0-full.js`）
+### 单文件包（`planets-engine-v3.67.1-full.js`）
 
 - 格式：IIFE（不是 ESM，没有 `export` 语句），加载后读取全局 `PlanetsEngineFull`。
 - 内容：仅引擎运行时——`dist/src` 下全部 5,165 个 JS 模块；`demo/`（Three.js / WebGPU 演示页）、`bin/`（CLI）、`tests/`、`docs/`、`scripts/` 不参与运行时打包，保留在源码归档中。
 
-### 源码工程（`planets-engine-v3.67.0-source.tar.gz`）
+### 源码工程（`planets-engine-v3.67.1-source.tar.gz`）
 
-- `package.json`：`name: planets-engine`、`version: 3.67.0`、`type: module`、`license: MIT`、`main: ./dist/src/index.js`、`types: ./dist/src/index.d.ts`。
+- `package.json`：`name: planets-engine`、`version: 3.67.1`、`type: module`、`license: MIT`、`main: ./dist/src/index.js`、`types: ./dist/src/index.d.ts`。
 - 子路径导出（`exports`）：
 
 | 子路径 | 入口 |
@@ -73,7 +73,7 @@ import { stringifyWorldV2, deserializeWorldV2 } from 'planets-engine/snapshot-v2
 
 ```bash
 # 1) 解压源码工程
-tar -xzf planets-engine-v3.67.0-source.tar.gz
+tar -xzf planets-engine-v3.67.1-source.tar.gz
 cd planets-engine
 
 # 2) 全量编译 TypeScript → dist/（tsc 6.0.3，0 报错）
@@ -88,7 +88,7 @@ EOF
 npx --yes esbuild@0.28.2 pe365-full-entry.js \
   --bundle --format=iife --global-name=PlanetsEngineFull \
   --minify --target=es2020 --legal-comments=none \
-  --outfile=planets-engine-v3.67.0-full.js
+  --outfile=planets-engine-v3.67.1-full.js
 ```
 
 最后在压缩产物前加一段说明头注释（来源、编译方式、导出统计、构建日期），即本仓库发布的 6,014,721 字节版本。
@@ -114,7 +114,7 @@ npx --yes esbuild@0.28.2 pe365-full-entry.js \
 ### 基础：创建世界并推进
 
 ```html
-<script src="planets-engine-v3.67.0-full.js"></script>
+<script src="planets-engine-v3.67.1-full.js"></script>
 <script>
   const PE = window.PlanetsEngineFull;
 
@@ -255,9 +255,9 @@ node scripts/parity-harness.mjs
 - 块时间步有 KDK/Hermite 子循环与一层滞回细化；跨层碰撞排序未做。
 - 快照不持久化自定义系统与运行时覆盖；不提供跨版本状态迁移。
 
-## 7. 版本说明（v3.67.0）
+## 7. 版本说明（v3.67.1）
 
-- 模块数 5,165、导出 6,959；相对 v3.61（5,114 模块 / 6,150 导出）新增 49 个模块、786 个导出，保持全局名 `PlanetsEngineFull` 与主入口向后兼容。
+- 模块数 5,165、导出 6,959；相对 v3.61（5,114 模块 / 6,150 导出）新增 51 个模块、809 个导出，保持全局名 `PlanetsEngineFull` 与主入口向后兼容。
 - v3.67 架构硬化：显式六阶段 `WorldSystemScheduler`（含运行时 `configure` 覆盖）、15 组结构化分组输入、子系统快照持久化、`package.json` 子路径导出、`World.reset(seed)` 生命周期重置、检查点封套与 `worldReplay` 扩展。
 - 行星沙盒常见系统补移植：Barycenter/Lagrange L1–L5、Tether 运行时、CompositionTransfer、ExplosionFragmentation、MassLossSystem、PolytropeSystem、MaterialData / Composition MOI / GasThickness、Deformation J2、TabulatedFunction、Factorization 等。
 - 原始完整开发记录（365 KB `README.md`、`使用说明.md`、`快速开始.md`、`PARITY.md`、`PARITY_AUDIT.md`）位于源码归档根目录。
