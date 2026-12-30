@@ -1,2 +1,2 @@
-3ee42e1825456fd0dbd8c1a2821f8c1792812dbc8e15135ae386f3126dc7d863  planets-engine-v3.65.0-full.js
-69af3efe69f6503d415df42a903df041fb80dffdfdc54f96b6155873925f4f53  planets-engine-v3.65.0-source.tar.gz
+71b004faa6f9abe59be1a34fe2e05e03f5cbda698764ec0134785b813b316915  planets-engine-v3.66.0-full.js
+29cbb2e85e7cd5593267221dad373a6ea1101149a15759de3f61ef1811652d1b  planets-engine-v3.66.0-source.tar.gz
