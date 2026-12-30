@@ -8,19 +8,19 @@
 | 项目 | 值 |
 |---|---|
 | 引擎版本 | `3.65.0`（`package.json` version / 源码 README 标题均为 v3.65） |
-| 单文件包 | `planets-engine-v3.65.0-full.js` · **5,988,088 字节** |
-| SHA-256 | `bc6397069faab10de7e32fe23a45380133d7ae25d270d617f18fd5a64066a37b` |
-| 源码工程包 | `planets-engine-v3.65.0-source.tar.gz` · **12,839,980 字节** |
-| 源码包 SHA-256 | `ca58251b3ffb1deb9457b4b11e8ed8feed3b9a1841a20f3823464d318d05407a` |
+| 单文件包 | `planets-engine-v3.65.0-full.js` · **6,013,955 字节** |
+| SHA-256 | `3ee42e1825456fd0dbd8c1a2821f8c1792812dbc8e15135ae386f3126dc7d863` |
+| 源码工程包 | `planets-engine-v3.65.0-source.tar.gz` · **12,902,319 字节** |
+| 源码包 SHA-256 | `69af3efe69f6503d415df42a903df041fb80dffdfdc54f96b6155873925f4f53` |
 | 打包格式 | IIFE，全局变量 `PlanetsEngineFull`，ES2020，压缩，`legal-comments=none` |
-| 模块 | `dist/src` 下 **5,163** 个 JS 模块全部打入（缺失 0） |
-| 导出 | **6,936** 个导出；与原生 ESM 入口 `dist/src/index.js` 的导出名逐项一致（缺失 0） |
+| 模块 | `dist/src` 下 **5,165** 个 JS 模块全部打入（缺失 0） |
+| 导出 | **6,958** 个导出；与原生 ESM 入口 `dist/src/index.js` 的导出名逐项一致（缺失 0） |
 | 引擎自述测试 | 全量 `tests/*.test.mjs` 13,333 项，parity harness 5,555 项（来自源码工程 README） |
 | 许可证 | MIT |
 
 ## 1. 引擎定位
 
-**planets-engine 是《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）**，独立实现的 TypeScript 行星物理引擎（系统语义与玩法风格参考同类商业行星沙盒），覆盖 N 体引力 / 潮汐 / 撞击碎裂 / 大气气候 / 恒星演化等子系统，浏览器与 Node 直接运行，零第三方运行时依赖。v3.65 的 `src/` 共 5,163 个 TypeScript 模块，`package.json` 的主入口与 `exports["."]` 都指向 `./dist/src/index.js`；本次就是从这个正式主入口全量导出的。
+**planets-engine 是《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）**，独立实现的 TypeScript 行星物理引擎（系统语义与玩法风格参考同类商业行星沙盒），覆盖 N 体引力 / 潮汐 / 撞击碎裂 / 大气气候 / 恒星演化等子系统，浏览器与 Node 直接运行，零第三方运行时依赖。v3.65 的 `src/` 共 5,165 个 TypeScript 模块，`package.json` 的主入口与 `exports["."]` 都指向 `./dist/src/index.js`；本次就是从这个正式主入口全量导出的。
 
 定位要点：
 
@@ -36,7 +36,7 @@
 ### 单文件包（`planets-engine-v3.65.0-full.js`）
 
 - 格式：IIFE（不是 ESM，没有 `export` 语句），加载后读取全局 `PlanetsEngineFull`。
-- 内容：仅引擎运行时——`dist/src` 下全部 5,163 个 JS 模块；`demo/`（Three.js / WebGPU 演示页）、`bin/`（CLI）、`tests/`、`docs/`、`scripts/` 不参与运行时打包，保留在源码归档中。
+- 内容：仅引擎运行时——`dist/src` 下全部 5,165 个 JS 模块；`demo/`（Three.js / WebGPU 演示页）、`bin/`（CLI）、`tests/`、`docs/`、`scripts/` 不参与运行时打包，保留在源码归档中。
 
 ### 源码工程（`planets-engine-v3.65.0-source.tar.gz`）
 
@@ -91,7 +91,7 @@ npx --yes esbuild@0.28.2 pe365-full-entry.js \
   --outfile=planets-engine-v3.65.0-full.js
 ```
 
-最后在压缩产物前加一段说明头注释（来源、编译方式、导出统计、构建日期），即本仓库发布的 5,988,088 字节版本。
+最后在压缩产物前加一段说明头注释（来源、编译方式、导出统计、构建日期），即本仓库发布的 6,013,955 字节版本。
 
 > 旧版 v3.61 全量包（5,708,027 B）使用同一套入口和 esbuild 参数，全局名也是 `PlanetsEngineFull`。
 
@@ -99,10 +99,10 @@ npx --yes esbuild@0.28.2 pe365-full-entry.js \
 
 | 检查 | 结果 |
 |---|---|
-| `tsc -p tsconfig.json` | 退出码 0，0 报错，生成 `dist/src` 下 5,163 个 `.js` |
-| esbuild `--metafile` 输入清单 | 5,163 个 `dist/src/*.js` + 1 个入口，`dist/src` 文件全部命中，未打入 **0** 个 |
-| 原生 `import(dist/src/index.js)` 导出数 | **6,936** |
-| 单文件包加载后的 `PlanetsEngineFull` 导出数 | **6,936**，与原生导出名排序后逐项比较 **identical = true** |
+| `tsc -p tsconfig.json` | 退出码 0，0 报错，生成 `dist/src` 下 5,165 个 `.js` |
+| esbuild `--metafile` 输入清单 | 5,165 个 `dist/src/*.js` + 1 个入口，`dist/src` 文件全部命中，未打入 **0** 个 |
+| 原生 `import(dist/src/index.js)` 导出数 | **6,958** |
+| 单文件包加载后的 `PlanetsEngineFull` 导出数 | **6,958**，与原生导出名排序后逐项比较 **identical = true** |
 | 冒烟测试（Node `vm` 隔离上下文） | 建 `Body` 恒星 + `Body.orbit` 地球，`new World({dt:900,integrator:'hermite4'})`，`world.add(sun, earth); world.step()` 返回 `time=900`，2 个天体，地球日心距 `1.000000000000181 AU` |
 | 关键导出存在性 | `World`、`Body`、`MATERIALS`、`v3`、`AU`、`DAY`、`YEAR`、`accelerations`、`determineCelestialType`、`Composition`、`worldCheckpoint` 全部存在 |
 | API 冒烟（单文件包） | 分组配置 `groups.core/gravity` 构造成功；`registerSystem({stage:'postStep'})` 注册成功；`serializeWorld` / `serializeWorldV2` + `validateWorldSnapshotV2` 通过；`worldCheckpoint` 保存→`restore` 还原 2 天体；`worldSchedulerV2` 返回完整调度计划与实时系统清单 |
@@ -257,7 +257,7 @@ node scripts/parity-harness.mjs
 
 ## 7. 版本说明（v3.65.0）
 
-- 模块数 5,163、导出 6,936；相对 v3.61（5,114 模块 / 6,150 导出）新增 49 个模块、786 个导出，保持全局名 `PlanetsEngineFull` 与主入口向后兼容。
+- 模块数 5,165、导出 6,958；相对 v3.61（5,114 模块 / 6,150 导出）新增 49 个模块、786 个导出，保持全局名 `PlanetsEngineFull` 与主入口向后兼容。
 - v3.65 架构硬化：显式六阶段 `WorldSystemScheduler`（含运行时 `configure` 覆盖）、15 组结构化分组输入、子系统快照持久化、`package.json` 子路径导出、`World.reset(seed)` 生命周期重置、检查点封套与 `worldReplay` 扩展。
 - 行星沙盒常见系统补移植：Barycenter/Lagrange L1–L5、Tether 运行时、CompositionTransfer、ExplosionFragmentation、MassLossSystem、PolytropeSystem、MaterialData / Composition MOI / GasThickness、Deformation J2、TabulatedFunction、Factorization 等。
 - 原始完整开发记录（365 KB `README.md`、`使用说明.md`、`快速开始.md`、`PARITY.md`、`PARITY_AUDIT.md`）位于源码归档根目录。
