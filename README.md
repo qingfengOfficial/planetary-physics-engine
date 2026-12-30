@@ -31,7 +31,7 @@
 
 **English overview** — planets-engine is an open source planetary physics engine written in TypeScript, designed with reference to the **Universe Sandbox** game engine. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,163 modules / 6,936 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
 
-**搜索关键词 / Keywords**：行星物理引擎、planet simulator、solar system simulator、N-body gravity simulation、astrophysics simulation、universe simulation、physics engine、TypeScript、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
+**搜索关键词 / Keywords**：行星物理引擎、宇宙沙盘、引力模拟、planet simulator、solar system simulator、universe sandbox、N-body gravity simulation、gravity simulation、astrophysics simulation、universe simulation、physics engine、TypeScript、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
 
 **适用场景**：行星 / 太阳系沙盒或网页宇宙模拟器；N 体引力、碰撞、潮汐、气候等天体物理教学与科普；浏览器（WebGL / Three.js 前端）或 Node.js 的物理计算后端；行星演化、积分器与天体物理算法研究。
 
