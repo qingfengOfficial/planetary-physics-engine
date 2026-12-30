@@ -1,2 +1,2 @@
 faa9f405e7c7966993864cc207a97ef1612e59155478116df6946e2976e21ce3  planets-engine-v3.67.1-full.js
-ec260ae8d713907bf08e7b76ec35c200c2bd334548d9c5e06003cc587cfbed94  ../github-release-assets-planets-engine/planets-engine-v3.67.1-source.tar.gz
+ec260ae8d713907bf08e7b76ec35c200c2bd334548d9c5e06003cc587cfbed94  planets-engine-v3.67.1-source.tar.gz
