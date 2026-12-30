@@ -29,7 +29,7 @@
 
 **《引力纪元》唯一的物理仿真引擎（物理 / 演化内核）** —— **TypeScript** 行星物理引擎（设计参考宇宙沙盘游戏引擎），覆盖 N 体引力、碰撞碎裂、潮汐形变、大气气候、磁场、恒星演化、地质、生命、辐射等 18 类子系统。纯数值计算、零第三方运行时依赖，浏览器与 Node 均可运行。
 
-**English overview** — planets-engine is an open source planetary physics engine written in TypeScript, designed with reference to the **Universe Sandbox** game engine. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,165 modules / 6,958 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
+**English overview** — planets-engine is an open source planetary physics engine written in TypeScript, designed with reference to the **Universe Sandbox** game engine. It simulates **N-body gravity simulation** (Verlet / Hermite 4/6/8, Barnes-Hut tree), **planet collisions and fragmentation**, **tides / tidal locking**, **atmospheres and climate**, **magnetic fields**, **planetary rings**, **stellar evolution**, geology, life and radiation across 18 subsystems. Use it as a **universe simulation** or **astrophysics simulation** backend in the browser or Node.js: the full engine ships as a **single zero-dependency JavaScript file** (IIFE, global `PlanetsEngineFull`, 5,165 modules / 6,959 exports) or as a complete TypeScript source archive. No rendering layer, no backend service, no third-party runtime dependencies.
 
 **搜索关键词 / Keywords**：行星物理引擎、宇宙沙盘、引力模拟、planet simulator、solar system simulator、universe sandbox、N-body gravity simulation、gravity simulation、astrophysics simulation、universe simulation、physics engine、TypeScript、单文件 JS 引擎、WebGL 行星模拟、碰撞碎裂、潮汐锁定、大气气候、恒星演化、astronomy、space simulation。
 
@@ -82,7 +82,7 @@
 
 **SHA-256**
 
-- `planets-engine-v3.67.0-full.js`：`1ae5d5016931dee8daa7137989a1b40cb8a4a5b0d0eda3a030d0e8a20f9ca9a0`
+- `planets-engine-v3.67.0-full.js`：`06bfe077f6a8ff5f58101e02cb2944e3a2e28f26fa10a042e1f0480811ed476c`
 - `planets-engine-v3.67.0-source.tar.gz`：`22280b8695fd196b4509151fb67fbd85cde238c2b745fdf017019556c0ca8b0c`
 
 ## 能力总览
@@ -193,7 +193,7 @@ python3 -m http.server 8123 --bind 127.0.0.1
 | 原生系统 | `computeBarycenter`、`computeLagrangePoint`、`LAGRANGE_POINT_TYPES`、`Composition`、`CompositionDepot`、`Tether`、`TetherSegment`、`TETHER_MATERIALS`、`createExplosionField`、`EXPLOSION_FRAGMENTATION_CONSTANTS` | 质心/拉格朗日点、成分转移、系绳、爆炸碎片场 |
 | 工具 / 其它 | `makeMcpToolApi`、`worldCheckpoint` 封套、`validateWorldCheckpointEnvelope` | MCP 控制面与检查点封套校验 |
 
-> 完整导出清单共 **6,958** 个符号（单文件包与原生 ESM 入口一致），上表只列常用入口。
+> 完整导出清单共 **6,959** 个符号（单文件包与原生 ESM 入口一致），上表只列常用入口。
 
 ### 分组配置
 
@@ -238,7 +238,7 @@ const restored = PE.worldCheckpoint(saved.envelopeJson, { mode: 'restore' });
 |---|---|
 | 版本 | `3.67.0`（`package.json` version / 源码 README 标题均为 v3.67） |
 | 模块 | `src/` 与 `dist/src/` 各 **5,165** 个 TypeScript / JS 模块 |
-| 导出 | **6,958** 个导出；单文件包与原生 ESM 入口 `dist/src/index.js` 导出名逐项一致（缺失 0） |
+| 导出 | **6,959** 个导出；单文件包与原生 ESM 入口 `dist/src/index.js` 导出名逐项一致（缺失 0） |
 | 打包 | esbuild 0.28.2 `--bundle --format=iife --global-name=PlanetsEngineFull --minify --target=es2020 --legal-comments=none` |
 | 单文件包冒烟 | Node 隔离 VM：恒星 + `Body.orbit` 地球，`World.step()` 返回 `time=900`，2 天体，日心距 `1.000000000000181 AU`；另实测分组配置、自定义 `postStep` 系统、v1/v2 快照与检查点保存/恢复 |
 | 引擎自述测试 | `tests/engine.test.mjs` 449 项；全量 `tests/*.test.mjs` 13,333 项（5,577 个文件）；parity harness 5,555 项（来自源码工程 README / `使用说明.md`） |
