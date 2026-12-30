@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qingfengOfficial/planetary-physics-engine/releases/tag/v3.66.0"><img alt="Version" src="https://img.shields.io/badge/version-3.66.0-blue"></a>
+  <a href="https://github.com/qingfengOfficial/planetary-physics-engine/releases/tag/v3.67.0"><img alt="Version" src="https://img.shields.io/badge/version-3.67.0-blue"></a>
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5%2C163%20modules-3178C6">
   <img alt="Runtime dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-success">
@@ -67,23 +67,23 @@
 - **负责“算什么”，不负责“怎么画”**：输出数值状态与事件（位置 / 速度 / 质量 / 半径 / 温度 / 成分 / 碰撞结果等）；渲染、交互、场景、存档、日志与时间控制由调用方实现。
 - **零第三方运行时依赖**：纯 TypeScript 编译产物，无 WASM / 原生模块硬依赖；可在浏览器 `<script>`、任意 JS 运行时与 Node 中直接执行。
 - **两种分发形态**：
-  1. **单文件 JS 包**（本仓库 [`planets-engine-v3.66.0-full.js`](planets-engine-v3.66.0-full.js)）——全量运行时合并为一个 IIFE，全局变量 `PlanetsEngineFull`；
-  2. **完整源码工程归档**（Release 资产 `planets-engine-v3.66.0-source.tar.gz`，含 `src/`、`dist/`、`tests/`、`scripts/`、`demo/`、`bin/`、`docs/` 与原始文档）。
+  1. **单文件 JS 包**（本仓库 [`planets-engine-v3.67.0-full.js`](planets-engine-v3.67.0-full.js)）——全量运行时合并为一个 IIFE，全局变量 `PlanetsEngineFull`；
+  2. **完整源码工程归档**（Release 资产 `planets-engine-v3.67.0-source.tar.gz`，含 `src/`、`dist/`、`tests/`、`scripts/`、`demo/`、`bin/`、`docs/` 与原始文档）。
 
-## 下载（Release v3.66.0）
+## 下载（Release v3.67.0）
 
 | 文件 | 说明 | 大小 |
 |---|---|---:|
-| [planets-engine-v3.66.0-full.js](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.66.0/planets-engine-v3.66.0-full.js) | 全量单文件 JS 引擎（IIFE，全局 `PlanetsEngineFull`，ES2020 压缩） | 6,013,955 B |
-| [planets-engine-v3.66.0-source.tar.gz](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.66.0/planets-engine-v3.66.0-source.tar.gz) | 完整源码工程（5,165 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 12,902,464 B |
-| [SHA256SUMS.txt](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.66.0/SHA256SUMS.txt) | 上述文件的 SHA-256 校验清单 | — |
+| [planets-engine-v3.67.0-full.js](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.67.0/planets-engine-v3.67.0-full.js) | 全量单文件 JS 引擎（IIFE，全局 `PlanetsEngineFull`，ES2020 压缩） | 6,014,721 B |
+| [planets-engine-v3.67.0-source.tar.gz](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.67.0/planets-engine-v3.67.0-source.tar.gz) | 完整源码工程（5,165 个 TS 源码模块 + 编译产物 + 测试 + 文档 + demo） | 12,904,973 B |
+| [SHA256SUMS.txt](https://github.com/qingfengOfficial/planetary-physics-engine/releases/download/v3.67.0/SHA256SUMS.txt) | 上述文件的 SHA-256 校验清单 | — |
 
-单文件 JS 包同时保存在仓库内：[`planets-engine-v3.66.0-full.js`](planets-engine-v3.66.0-full.js)。
+单文件 JS 包同时保存在仓库内：[`planets-engine-v3.67.0-full.js`](planets-engine-v3.67.0-full.js)。
 
 **SHA-256**
 
-- `planets-engine-v3.66.0-full.js`：`71b004faa6f9abe59be1a34fe2e05e03f5cbda698764ec0134785b813b316915`
-- `planets-engine-v3.66.0-source.tar.gz`：`29cbb2e85e7cd5593267221dad373a6ea1101149a15759de3f61ef1811652d1b`
+- `planets-engine-v3.67.0-full.js`：`1ae5d5016931dee8daa7137989a1b40cb8a4a5b0d0eda3a030d0e8a20f9ca9a0`
+- `planets-engine-v3.67.0-source.tar.gz`：`22280b8695fd196b4509151fb67fbd85cde238c2b745fdf017019556c0ca8b0c`
 
 ## 能力总览
 
@@ -110,7 +110,7 @@
 | 潮汐演化 | 均匀 Maxwell 复 Love 数 k2*(ω)、Kaula 偏心率潮汐功率、Hut 常时滞平衡潮迁移 |
 | 逐体时间步 | block 调度器、KDK/Hermite 子循环、滞回细化、碰撞排序、层级重平衡 |
 
-**架构与扩展能力（v3.66）**
+**架构与扩展能力（v3.67）**
 
 - **唯一时间推进入口**：`World.step()`；自适应积分拒绝时整步回滚，不执行后续系统。
 - **显式系统调度器**：`World.systems`（`WorldSystemScheduler`）按 `postIntegrate → postStructure → postParticles → postCollisions → postTides → postStep` 六个阶段执行，阶段内按 `priority` 升序、`name` 字典序决胜；支持自定义系统、`listSystems()` / `stats()` 与运行时 `configureSystem()` 覆盖。
@@ -123,7 +123,7 @@
 ### A. 浏览器 / 任意 JS 环境（单文件包）
 
 ```html
-<script src="planets-engine-v3.66.0-full.js"></script>
+<script src="planets-engine-v3.67.0-full.js"></script>
 <script>
   const PE = window.PlanetsEngineFull;
 
@@ -151,7 +151,7 @@ Node 中可结合 `node:vm` 或直接把该文件当普通脚本执行后读取�
 ### B. 源码工程（Node 22 + TypeScript）
 
 ```bash
-tar -xzf planets-engine-v3.66.0-source.tar.gz
+tar -xzf planets-engine-v3.67.0-source.tar.gz
 cd planets-engine
 
 # 编译（tsc 6.0.3，0 报错；无需 npm install）
@@ -232,11 +232,11 @@ const saved = PE.worldCheckpoint(world, { includeSubsystems: false, label: 'nigh
 const restored = PE.worldCheckpoint(saved.envelopeJson, { mode: 'restore' });
 ```
 
-## 版本与完整性（v3.66.0）
+## 版本与完整性（v3.67.0）
 
 | 项目 | 值 |
 |---|---|
-| 版本 | `3.66.0`（`package.json` version / 源码 README 标题均为 v3.66） |
+| 版本 | `3.67.0`（`package.json` version / 源码 README 标题均为 v3.67） |
 | 模块 | `src/` 与 `dist/src/` 各 **5,165** 个 TypeScript / JS 模块 |
 | 导出 | **6,958** 个导出；单文件包与原生 ESM 入口 `dist/src/index.js` 导出名逐项一致（缺失 0） |
 | 打包 | esbuild 0.28.2 `--bundle --format=iife --global-name=PlanetsEngineFull --minify --target=es2020 --legal-comments=none` |
@@ -269,7 +269,7 @@ planets-engine/
 ├── PARITY.md            # 子系统 parity 账本（18 类子系统 + 边界）
 ├── README.md            # 引擎原始完整文档（含各轮增量与边界）
 ├── 使用说明.md / 快速开始.md
-└── package.json         # name=planets-engine, version=3.66.0, license=MIT, exports 子路径
+└── package.json         # name=planets-engine, version=3.67.0, license=MIT, exports 子路径
 ```
 
 ## 文档
