@@ -68,13 +68,13 @@ There are similar projects on GitHub, but **few open-source projects directly ta
 | Tides, rotation, deformation | Yes (tidal heating/locking, deformation tensors) | Not mentioned | Not mentioned | Not mentioned | Some research models | Not mentioned | Not mentioned |
 | Atmospheres, climate, magnetic fields, stellar evolution | Yes (multiple subsystems) | Not mentioned | Not mentioned | Not mentioned | Yes (atmosphere/climate/habitability, etc.) | Not mentioned | Not mentioned |
 | Browser 3D rendering / UI | Rendering-agnostic (separate renderer; integrates with Three.js) | Yes | Yes | Yes | No | Simple WebGL demo | No (library) |
-| Single-file zero-dependency distribution | Yes (single-file JS, 6,936 exports) | No | No | No | No | No | No |
+| Single-file zero-dependency distribution | Yes (single-file JS, 7,087 exports) | No | No | No | No | No | No |
 
 ## Differentiation of this repository
 
 1. **End-to-end physical evolution**: 18 coupled subsystems in one engine, including N-body gravity, collisions and fragmentation, tidal locking and deformation, atmospheres and climate, magnetic fields, planetary rings, stellar evolution, geology, life and radiation.
 2. **Engine/renderer separation**: outputs numeric state and events only; can serve as the physics backend for WebGL/Three.js frontends, Node services or AI agents.
-3. **Single-file, zero dependencies**: 5,163 TypeScript modules built into a 5.99 MB single-file IIFE (6,936 exports) that runs directly in a browser `<script>` or Node.
+3. **Single-file, zero dependencies**: 5,180 TypeScript modules built into a 6.10 MB single-file IIFE (7,087 exports) that runs directly in a browser `<script>` or Node.
 4. **Open license**: MIT, suitable for commercial use and further development.
 5. **Distinctive features**: post-collision merging and mass/volume/planet-type evolution, plastic deformation and fragment generation are rarely fully implemented in high-star public projects.
 
