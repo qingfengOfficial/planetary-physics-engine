@@ -1,8 +1,8 @@
 # 相似项目调研与定位对比（中文版）
 
-> **设计参考**：宇宙沙盘（Universe Sandbox）游戏引擎。
+> **免责声明**：本调研为独立文档，与 Universe Sandbox 的开发商、发行商无任何关联、授权或背书关系；相关名称仅用于描述性比较，商标归其权利人所有。
 
-> 调研对象：[qingfengOfficial/planetary-physics-engine](https://github.com/qingfengOfficial/planetary-physics-engine)（planets-engine v3.65.0）
+> 调研对象：[qingfengOfficial/planetary-physics-engine](https://github.com/qingfengOfficial/planetary-physics-engine)（planets-engine v3.69.0）
 > 调研日期：2026-12-29
 > 数据来源：GitHub Search API 与 GitHub REST API（仓库元数据 + 公开 README）
 > 说明：Star、许可证、语言、更新时间均为 2026-12-29 快照；功能对比依据公开描述与 README，未逐个仓库做源码级审计。
@@ -68,13 +68,13 @@ GitHub 上**有相似项目，但直接对标的开源项目很少**：
 | 潮汐、自转、形变 | 有（潮汐加热/锁定、形变张量） | 未提及 | 未提及 | 未提及 | 部分科研模型 | 未提及 | 未提及 |
 | 大气、气候、磁场、恒星演化 | 有（多子系统） | 未提及 | 未提及 | 未提及 | 有（大气/气候/宜居性等） | 未提及 | 未提及 |
 | 浏览器 3D 渲染/交互界面 | 不含渲染（引擎与渲染分离，可接 Three.js） | 有 | 有 | 有 | 无 | 有简单 WebGL 演示 | 无（库） |
-| 单文件零依赖发行 | 有（单文件 JS，7,087 导出） | 否 | 否 | 否 | 否 | 否 | 否 |
+| 单文件零依赖发行 | 有（单文件 JS，7,563 导出） | 否 | 否 | 否 | 否 | 否 | 否 |
 
 ## 本仓库的差异化定位
 
 1. **全链路物理演化**：N 体引力、碰撞碎裂、潮汐锁定与形变、大气气候、磁场、行星环、恒星演化、地质、生命、辐射等 18 类子系统在同一引擎内耦合。
 2. **引擎与渲染解耦**：只输出数值状态与事件，不绑定渲染器；可直接作为 WebGL/Three.js 前端、Node 服务或 AI Agent 的物理后端。
-3. **单文件零依赖**：5,180 个 TypeScript 模块构建为 6.10 MB 单文件 IIFE（7,087 个导出），浏览器 `<script>` 与 Node 都能直接运行。
+3. **单文件零依赖**：5,236 个 TypeScript 模块构建为 6.31 MB 单文件 IIFE（7,563 个导出），浏览器 `<script>` 与 Node 都能直接运行。
 4. **开源许可证**：MIT，便于商用与二次开发。
 5. **差异化功能**：碰撞后的并合、质量/体积/行星类型演化、塑性形变与碎块生成等能力，公开的高星项目中少见完整实现。
 
